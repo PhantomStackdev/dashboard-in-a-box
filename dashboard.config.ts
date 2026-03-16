@@ -110,9 +110,9 @@ export interface DashboardConfig {
 // ─── Default Configuration ──────────────────────────────────────────
 
 const config: DashboardConfig = {
-  name: 'DASHBOARD',
-  tagline: 'COMMAND CENTER',
-  version: 'v1.0',
+  name: 'NEXUS',
+  tagline: 'OPERATIONS COMMAND CENTER',
+  version: 'v2.4.1',
   logo: '◈',
 
   defaultTheme: 'cyberpunk',
@@ -138,38 +138,45 @@ const config: DashboardConfig = {
   ],
 
   externalLinks: [
-    { href: 'https://github.com', label: 'GitHub', icon: '🐙' },
-    { href: 'https://example.com', label: 'Docs', icon: '📖' },
+    { href: 'https://github.com/PhantomStackdev/dashboard-in-a-box', label: 'GitHub', icon: '🐙' },
+    { href: 'https://github.com/PhantomStackdev/dashboard-in-a-box#readme', label: 'Docs', icon: '📖' },
   ],
 
   statCards: [
     {
       id: 'users',
       label: 'ACTIVE USERS',
-      value: '1,284',
-      subtitle: 'Currently online',
+      value: '12,847',
+      subtitle: '+18% from last week',
       accent: 'cyan',
     },
     {
       id: 'revenue',
       label: 'REVENUE',
-      value: '$48.2K',
-      subtitle: 'This month',
+      value: '$284.5K',
+      subtitle: '↑ $32K vs last month',
       accent: 'magenta',
     },
     {
       id: 'uptime',
       label: 'UPTIME',
-      value: '99.9%',
-      subtitle: 'Last 30 days',
+      value: '99.97%',
+      subtitle: 'Last 90 days',
       accent: 'green',
     },
     {
-      id: 'tickets',
-      label: 'OPEN TICKETS',
-      value: '23',
-      subtitle: 'Pending review',
+      id: 'deploys',
+      label: 'DEPLOYMENTS',
+      value: '147',
+      subtitle: 'This sprint · 0 failures',
       accent: 'yellow',
+    },
+    {
+      id: 'latency',
+      label: 'AVG LATENCY',
+      value: '42ms',
+      subtitle: 'P95: 128ms',
+      accent: 'orange',
     },
   ],
 
@@ -180,25 +187,25 @@ const config: DashboardConfig = {
       type: 'area',
       accent: 'cyan',
       demoData: [
-        { label: 'Mon', value: 420 },
-        { label: 'Tue', value: 380 },
-        { label: 'Wed', value: 510 },
-        { label: 'Thu', value: 470 },
-        { label: 'Fri', value: 620 },
-        { label: 'Sat', value: 340 },
-        { label: 'Sun', value: 290 },
+        { label: 'Mon', value: 4200 },
+        { label: 'Tue', value: 3800 },
+        { label: 'Wed', value: 5100 },
+        { label: 'Thu', value: 4700 },
+        { label: 'Fri', value: 6200 },
+        { label: 'Sat', value: 3400 },
+        { label: 'Sun', value: 2900 },
       ],
     },
     {
       id: 'categories',
-      title: 'BY CATEGORY',
+      title: 'RESOURCE ALLOCATION',
       type: 'donut',
       accent: 'magenta',
       demoData: [
-        { label: 'Sales', value: 42 },
-        { label: 'Support', value: 28 },
-        { label: 'Marketing', value: 18 },
-        { label: 'Engineering', value: 12 },
+        { label: 'Compute', value: 38 },
+        { label: 'Storage', value: 24 },
+        { label: 'Network', value: 20 },
+        { label: 'Database', value: 18 },
       ],
     },
   ],
@@ -220,8 +227,8 @@ const config: DashboardConfig = {
     quickActions: true,
   },
 
-  statusText: 'SYSTEM ONLINE',
-  statusSubtext: 'NODE: PRIMARY',
+  statusText: 'ALL SYSTEMS OPERATIONAL',
+  statusSubtext: 'CLUSTER: US-EAST-1 · 6 NODES',
 };
 
 export default config;
